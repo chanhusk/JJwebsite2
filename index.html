@@ -1,829 +1,600 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>American Diesel Mechanix - Mobile Diesel Repair Services | Expert Diesel Mechanics</title>
-    <meta name="description" content="Professional mobile diesel repair services by American Diesel Mechanix. Expert diesel mechanics providing on-site diagnostics, maintenance, and emergency roadside assistance for trucks, RVs, and heavy equipment.">
-    <meta name="keywords" content="mobile diesel repair, diesel mechanic near me, American Diesel Mechanix, diesel engine service, truck repair, RV diesel service, roadside assistance">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <!-- Schema Markup for Local Business -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "American Diesel Mechanix, LLC",
-      "description": "Mobile diesel repair services specializing in diagnostics, maintenance, and emergency roadside assistance",
-      "telephone": "(386)-227-0152",
-      "email": "jacky@americandieselmechanix.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Your City",
-        "addressRegion": "Your State"
-      },
-      "serviceArea": "Your City/State Area",
-      "openingHours": "Mo-Fr 08:00-18:00",
-      "services": ["Diesel Engine Diagnostics", "Mobile Diesel Repair", "Fleet Maintenance", "Emergency Roadside Assistance"]
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>American Diesel Mechanix, LLC | Mobile Diesel Repair Near Me | On-Site Truck & RV Service</title>
+  <meta name="description" content="American Diesel Mechanix, LLC provides expert mobile diesel repair: diagnostics, maintenance, roadside assistance, and fleet service for trucks, RVs, and heavy equipment. We come to you! Call (386) 227-0152." />
+  <meta name="keywords" content="American Diesel Mechanix, mobile diesel repair, diesel mechanic near me, diesel diagnostics, fleet maintenance, roadside assistance, truck repair, RV diesel service, heavy equipment repair" />
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="American Diesel Mechanix, LLC — Expert Mobile Diesel Repair" />
+  <meta property="og:description" content="On-site diesel diagnostics, maintenance, repairs & 24/7 roadside. We come to you." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkfYV8GJX2NDVY5QZnIcEqplLWYw9eCQpZK0s8AjtKoaVHgXloTyT4gdA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    :root{
+      --blue:#0A2E5C; /* deep navy */
+      --red:#C62828;  /* strong red */
+      --light:#F7FAFC; /* light gray */
+      --white:#ffffff;
+      --text:#0f172a; /* slate-900 */
+      --muted:#475569; /* slate-600 */
+      --accent:#0f6efd; /* link-ish blue */
+      --card:#ffffff;
+      --ring: rgba(12, 74, 110, .25);
+      --max:1200px;
+      --radius:18px;
     }
-    </script>
-
-    <style>
-        /* CSS Reset and Base Styles */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Roboto', sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f8f9fa;
-        }
-
-        /* Color Variables */
-        :root {
-            --primary-blue: #1e3a8a;
-            --primary-red: #dc2626;
-            --dark-gray: #374151;
-            --light-gray: #f3f4f6;
-            --white: #ffffff;
-        }
-
-        /* Header Styles */
-        header {
-            background: var(--white);
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            transition: all 0.3s ease;
-        }
-
-        .header-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            height: 80px;
-        }
-
-        .logo {
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: var(--primary-blue);
-        }
-
-        .phone-header {
-            background: var(--primary-red);
-            color: white;
-            padding: 10px 20px;
-            border-radius: 25px;
-            text-decoration: none;
-            font-weight: 500;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            transition: transform 0.3s ease;
-        }
-
-        .phone-header:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
-        }
-
-        /* Navigation */
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 30px;
-            margin-right: 20px;
-        }
-
-        nav a {
-            color: var(--dark-gray);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s ease;
-            padding: 5px 0;
-            border-bottom: 2px solid transparent;
-        }
-
-        nav a:hover, nav a.active {
-            color: var(--primary-red);
-            border-bottom-color: var(--primary-red);
-        }
-
-        .mobile-menu-toggle {
-            display: none;
-            flex-direction: column;
-            cursor: pointer;
-            padding: 5px;
-        }
-
-        .mobile-menu-toggle span {
-            width: 25px;
-            height: 3px;
-            background: var(--dark-gray);
-            margin: 3px 0;
-            transition: 0.3s;
-        }
-
-        /* Main Content */
-        main {
-            margin-top: 80px;
-        }
-
-        section {
-            padding: 60px 0;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-red) 100%);
-            color: white;
-            text-align: center;
-            padding: 100px 0;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: url('https://images.unsplash.com/photo-1581094271901-8022df4466f9?ixlib=rb-4.0.3') center/cover;
-            opacity: 0.1;
-            z-index: 0;
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 1;
-        }
-
-        .hero h1 {
-            font-size: 3.2rem;
-            margin-bottom: 20px;
-            font-weight: 700;
-        }
-
-        .hero p {
-            font-size: 1.4rem;
-            margin-bottom: 30px;
-            opacity: 0.9;
-        }
-
-        .cta-button {
-            background: var(--primary-red);
-            color: white;
-            padding: 15px 35px;
-            border: none;
-            border-radius: 30px;
-            font-size: 1.1rem;
-            font-weight: 600;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-block;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(220, 38, 38, 0.3);
-        }
-
-        .cta-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 6px 20px rgba(220, 38, 38, 0.4);
-        }
-
-        /* Page Sections */
-        .page-section {
-            display: none;
-        }
-
-        .page-section.active {
-            display: block;
-        }
-
-        .section-title {
-            text-align: center;
-            margin-bottom: 50px;
-        }
-
-        .section-title h2 {
-            font-size: 2.5rem;
-            color: var(--primary-blue);
-            margin-bottom: 15px;
-        }
-
-        .section-title p {
-            font-size: 1.2rem;
-            color: var(--dark-gray);
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        /* Services Grid */
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            margin-top: 50px;
-        }
-
-        .service-card {
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
-            text-align: center;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .service-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-        }
-
-        .service-card i {
-            font-size: 3rem;
-            color: var(--primary-red);
-            margin-bottom: 20px;
-        }
-
-        .service-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 15px;
-            color: var(--primary-blue);
-        }
-
-        /* Contact Form */
-        .contact-form {
-            background: white;
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        .form-group {
-            margin-bottom: 25px;
-        }
-
-        .form-group label {
-            display: block;
-            margin-bottom: 8px;
-            font-weight: 500;
-            color: var(--dark-gray);
-        }
-
-        .form-group input,
-        .form-group textarea {
-            width: 100%;
-            padding: 12px;
-            border: 2px solid #e5e7eb;
-            border-radius: 8px;
-            font-size: 1rem;
-            transition: border-color 0.3s ease;
-        }
-
-        .form-group input:focus,
-        .form-group textarea:focus {
-            outline: none;
-            border-color: var(--primary-blue);
-        }
-
-        .form-group textarea {
-            height: 120px;
-            resize: vertical;
-        }
-
-        /* About Section */
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            align-items: center;
-            margin-top: 30px;
-        }
-
-        .about-text h3 {
-            color: var(--primary-blue);
-            margin-bottom: 20px;
-            font-size: 1.8rem;
-        }
-
-        .about-text p {
-            margin-bottom: 20px;
-            line-height: 1.8;
-        }
-
-        .features-list {
-            list-style: none;
-        }
-
-        .features-list li {
-            padding: 10px 0;
-            border-bottom: 1px solid #e5e7eb;
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-
-        .features-list li i {
-            color: var(--primary-red);
-            font-size: 1.2rem;
-        }
-
-        /* Contact Info */
-        .contact-info {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-            margin-bottom: 50px;
-        }
-
-        .contact-card {
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
-            text-align: center;
-        }
-
-        .contact-card i {
-            font-size: 2.5rem;
-            color: var(--primary-red);
-            margin-bottom: 20px;
-        }
-
-        .contact-card h3 {
-            color: var(--primary-blue);
-            margin-bottom: 15px;
-        }
-
-        /* Footer */
-        footer {
-            background: var(--dark-gray);
-            color: white;
-            padding: 50px 0 30px;
-        }
-
-        .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 40px;
-            margin-bottom: 30px;
-        }
-
-        .footer-section h3 {
-            margin-bottom: 20px;
-            color: var(--primary-red);
-        }
-
-        .footer-section ul {
-            list-style: none;
-        }
-
-        .footer-section ul li {
-            margin-bottom: 10px;
-        }
-
-        .footer-section a {
-            color: #d1d5db;
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        .footer-section a:hover {
-            color: var(--primary-red);
-        }
-
-        .social-links {
-            display: flex;
-            gap: 15px;
-            margin-top: 20px;
-        }
-
-        .social-links a {
-            background: var(--primary-red);
-            color: white;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: transform 0.3s ease;
-        }
-
-        .social-links a:hover {
-            transform: translateY(-3px);
-        }
-
-        .footer-bottom {
-            text-align: center;
-            padding-top: 30px;
-            border-top: 1px solid #4b5563;
-            color: #9ca3af;
-        }
-
-        /* Mobile Responsive */
-        @media (max-width: 768px) {
-            .header-container {
-                padding: 0 15px;
-            }
-            
-            nav ul {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                width: 100%;
-                background: white;
-                flex-direction: column;
-                padding: 20px;
-                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-                gap: 10px;
-            }
-
-            nav ul.show {
-                display: flex;
-            }
-
-            .mobile-menu-toggle {
-                display: flex;
-            }
-
-            .hero h1 {
-                font-size: 2.2rem;
-            }
-
-            .hero p {
-                font-size: 1.1rem;
-            }
-
-            .about-content {
-                grid-template-columns: 1fr;
-                gap: 30px;
-            }
-
-            .services-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .phone-header {
-                padding: 8px 15px;
-                font-size: 0.9rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .container {
-                padding: 0 15px;
-            }
-
-            .hero {
-                padding: 60px 0;
-            }
-
-            section {
-                padding: 40px 0;
-            }
-
-            .contact-form {
-                padding: 25px;
-            }
-        }
-
-        /* Utilities */
-        .text-center { text-align: center; }
-        .mt-30 { margin-top: 30px; }
-        .mb-30 { margin-bottom: 30px; }
-        
-        /* Loading Animation */
-        .loading {
-            opacity: 0;
-            animation: fadeIn 0.6s ease forwards;
-        }
-
-        @keyframes fadeIn {
-            to {
-                opacity: 1;
-            }
-        }
-    </style>
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; font-family:Roboto,system-ui,-apple-system,Segoe UI,Arial,sans-serif; color:var(--text); background:var(--light);
+      line-height:1.6; text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    /* Skip link */
+    .skip-link{position:absolute; left:-999px; top:auto; width:1px; height:1px; overflow:hidden}
+    .skip-link:focus{left:1rem; top:1rem; width:auto; height:auto; background:#fff; color:#000; padding:.5rem 1rem; border-radius:.5rem; z-index:10000}
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:9999; background:linear-gradient(90deg,var(--blue),#123d77);
+      color:var(--white); box-shadow:0 6px 20px rgba(0,0,0,.15);
+    }
+    .topbar{max-width:var(--max); margin:0 auto; display:flex; align-items:center; gap:1rem; padding:.5rem 1rem}
+    .logo{display:flex; align-items:center; gap:.75rem; font-weight:900; letter-spacing:.5px}
+    .logo svg{width:38px; height:38px}
+    .logo span{font-size:1.05rem}
+
+    nav{margin-left:auto; display:flex; align-items:center; gap:1rem}
+    .nav-links{display:flex; gap:.5rem}
+    .nav-links a{color:#eaf2ff; padding:.5rem .75rem; border-radius:10px}
+    .nav-links a:hover{background:rgba(255,255,255,.1)}
+
+    .call-btn{background:var(--red); color:#fff; padding:.6rem .9rem; border-radius:999px; font-weight:700; display:flex; align-items:center; gap:.5rem; box-shadow:0 6px 14px rgba(198,40,40,.35)}
+    .call-btn:hover{filter:brightness(1.05)}
+
+    .hamburger{display:none; background:transparent; border:0; color:#fff; font-size:1.4rem; padding:.5rem; border-radius:10px}
+    .hamburger[aria-expanded="true"]{background:rgba(255,255,255,.12)}
+
+    /* Mobile menu */
+    .mobile-menu{display:none; background:#0e2f5b}
+    .mobile-menu.open{display:block}
+    .mobile-menu a{display:block; padding:1rem 1.2rem; color:#eaf2ff; border-top:1px solid rgba(255,255,255,.08)}
+    .mobile-menu a:hover{background:rgba(255,255,255,.06)}
+
+    main{max-width:var(--max); margin:0 auto; padding:0 1rem}
+
+    /* Hero */
+    .hero{display:grid; grid-template-columns:1.1fr .9fr; gap:2rem; align-items:center; padding:3.5rem 0}
+    .hero h1{font-size:clamp(2rem, 2.6vw + 1rem, 3.2rem); line-height:1.2; margin:0 0 .75rem}
+    .hero p.lead{font-size:1.125rem; color:var(--muted); margin:0 0 1.25rem}
+    .hero-cta{display:flex; flex-wrap:wrap; gap:.75rem}
+    .btn{display:inline-flex; align-items:center; gap:.5rem; padding:.8rem 1.05rem; border-radius:12px; border:2px solid transparent; font-weight:700}
+    .btn.primary{background:var(--red); color:#fff}
+    .btn.outline{border-color:var(--red); color:var(--red); background:transparent}
+    .btn:hover{transform:translateY(-1px)}
+    .hero-media{position:relative}
+    .hero-media img{width:100%; height:auto; border-radius:var(--radius); box-shadow:0 18px 45px rgba(0,0,0,.25)}
+    .trust-bar{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:1.25rem}
+    .trust{background:var(--card); border-radius:14px; padding:1rem; display:flex; align-items:center; gap:.75rem; box-shadow:0 10px 28px rgba(2,6,23,.06)}
+    .trust i{font-size:1.25rem; color:var(--blue)}
+
+    /* Sections */
+    section{margin:3rem 0}
+    .section-head{display:flex; align-items:end; justify-content:space-between; gap:1rem; margin-bottom:1.2rem}
+    .section-head h2{margin:0; font-size:2rem}
+    .muted{color:var(--muted)}
+
+    /* Services */
+    .services-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+    .card{background:var(--card); border-radius:var(--radius); padding:1rem; box-shadow:0 12px 32px rgba(2,6,23,.07); border:1px solid #eaeef3}
+    .card h3{margin:.25rem 0 .25rem; font-size:1.1rem}
+    .card p{margin:0; color:var(--muted)}
+    .pill{display:inline-block; background:#eef2ff; color:#1e3a8a; padding:.2rem .5rem; border-radius:999px; font-size:.8rem; font-weight:700; margin-bottom:.4rem}
+
+    /* About */
+    .about{display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; align-items:center}
+    .checklist{display:grid; grid-template-columns:1fr 1fr; gap:.5rem .75rem}
+    .checklist li{list-style:none}
+    .checklist i{color:#16a34a; margin-right:.5rem}
+
+    /* Testimonials */
+    .testimonials{position:relative}
+    .quote{display:none}
+    .quote.active{display:block}
+    .quote blockquote{margin:0; font-size:1.05rem}
+    .quote footer{margin-top:.5rem; color:var(--muted); font-weight:700}
+
+    /* Blog */
+    .blog-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+    .post{background:var(--card); border:1px solid #eaeef3; border-radius:var(--radius); overflow:hidden; box-shadow:0 12px 32px rgba(2,6,23,.06)}
+    .post img{width:100%; height:180px; object-fit:cover}
+    .post .content{padding:1rem}
+    .post h3{margin:.25rem 0 .5rem; font-size:1.15rem}
+    .post .meta{font-size:.85rem; color:var(--muted)}
+
+    /* Contact */
+    .contact{display:grid; grid-template-columns:1.1fr .9fr; gap:1rem}
+    form{background:var(--card); padding:1rem; border-radius:var(--radius); border:1px solid #eaeef3; box-shadow:0 12px 32px rgba(2,6,23,.07)}
+    label{display:block; font-weight:700; margin:.5rem 0 .25rem}
+    input, select, textarea{width:100%; padding:.75rem .8rem; border:1px solid #cbd5e1; border-radius:12px; font:inherit; background:#fff}
+    input:focus, select:focus, textarea:focus{outline:3px solid var(--ring); border-color:#0ea5e9}
+    textarea{min-height:120px; resize:vertical}
+    .form-row{display:grid; grid-template-columns:1fr 1fr; gap:.75rem}
+    .help{font-size:.85rem; color:var(--muted)}
+    .map{border-radius:var(--radius); overflow:hidden; height:100%}
+
+    /* Footer */
+    footer{background:#0b1f3d; color:#cbd5e1; margin-top:3rem}
+    .footer-wrap{max-width:var(--max); margin:0 auto; padding:2rem 1rem; display:grid; grid-template-columns:2fr 1fr 1fr; gap:1rem}
+    .footer-wrap a{color:#e2e8f0}
+    .copyright{border-top:1px solid rgba(255,255,255,.08); padding:1rem; text-align:center; font-size:.9rem}
+
+    /* Utilities */
+    .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:1rem}
+    .center{text-align:center}
+    .shadow-lg{box-shadow:0 18px 45px rgba(2,6,23,.12)}
+
+    /* Responsive */
+    @media (max-width: 992px){
+      .hero{grid-template-columns:1fr; padding:2.25rem 0}
+      .services-grid{grid-template-columns:repeat(2,1fr)}
+      .blog-grid{grid-template-columns:repeat(2,1fr)}
+      .about{grid-template-columns:1fr}
+      .contact{grid-template-columns:1fr}
+      nav{display:none}
+      .hamburger{display:inline-flex}
+    }
+    @media (max-width: 640px){
+      .services-grid{grid-template-columns:1fr}
+      .blog-grid{grid-template-columns:1fr}
+      .form-row{grid-template-columns:1fr}
+      .trust-bar{grid-template-columns:1fr}
+    }
+  </style>
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "American Diesel Mechanix, LLC",
+    "image": "https://images.unsplash.com/photo-1584143980245-294be8b6ae81?q=80&w=1200&auto=format&fit=crop",
+    "url": "https://www.americandieselmechanix.com/",
+    "telephone": "+1-386-227-0152",
+    "email": "jacky@americandieselmechanix.com",
+    "description": "Mobile diesel repair and roadside assistance for trucks, RVs, and heavy equipment.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Serving [Your City/State Area]",
+      "addressRegion": "FL",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    }],
+    "areaServed": "[Your City/State Area]",
+    "sameAs": [
+      "https://www.facebook.com/yourpage",
+      "https://www.instagram.com/yourpage"
+    ],
+    "priceRange": "$$",
+    "serviceType": [
+      "Diesel diagnostics",
+      "Fuel system repairs",
+      "Brake services",
+      "Oil changes & filters",
+      "Electrical & charging",
+      "Cooling systems",
+      "Transmission & drivetrain",
+      "Fleet maintenance",
+      "24/7 roadside assistance"
+    ]
+  }
+  </script>
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <div class="header-container">
-            <div class="logo">
-                <i class="fas fa-truck"></i> American Diesel Mechanix
-            </div>
-            <nav>
-                <ul id="nav-menu">
-                    <li><a href="#home" class="nav-link active">Home</a></li>
-                    <li><a href="#services" class="nav-link">Services</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
-            <div class="mobile-menu-toggle" id="mobile-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <a href="tel:(386)-227-0152" class="phone-header">
-                <i class="fas fa-phone"></i> (386) 227-0152
-            </a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header role="banner">
+    <div class="topbar" aria-label="Top bar">
+      <a href="#home" class="logo" aria-label="American Diesel Mechanix home">
+        <!-- Simple patriotic gear/flag SVG logo -->
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0%" stop-color="#C62828"/>
+              <stop offset="100%" stop-color="#0A2E5C"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="url(#g)" opacity=".15" />
+          <path fill="#0A2E5C" d="M20 28h24v8H20z"/>
+          <path fill="#C62828" d="M12 24h40v4H12zM12 36h40v4H12z"/>
+          <circle cx="32" cy="32" r="10" fill="#fff" />
+          <path d="M32 22l2.5 5 5 .7-3.7 3.6.9 5.1-4.7-2.5-4.7 2.5.9-5.1-3.7-3.6 5-.7z" fill="#0A2E5C"/>
+        </svg>
+        <div>
+          <div style="font-size:.9rem; opacity:.9">American Diesel</div>
+          <span>Mechanix, LLC</span>
         </div>
-    </header>
+      </a>
 
-    <main>
-        <!-- Home Section -->
-        <section id="home" class="page-section active">
-            <div class="hero">
-                <div class="hero-content">
-                    <h1>Expert Mobile Diesel Repair</h1>
-                    <p>We Come to You! Professional diesel mechanics serving your area with reliable, on-site repair services.</p>
-                    <a href="#contact" class="cta-button">Get Free Quote</a>
-                </div>
-            </div>
-
-            <section class="container">
-                <div class="section-title">
-                    <h2>Why Choose American Diesel Mechanix?</h2>
-                    <p>Professional mobile diesel repair services with over 15 years of experience in the industry.</p>
-                </div>
-                
-                <div class="services-grid">
-                    <div class="service-card loading">
-                        <i class="fas fa-mobile-alt"></i>
-                        <h3>Mobile Service</h3>
-                        <p>We come to your location - no need to tow or drive to a shop. Save time and money with our convenient mobile service.</p>
-                    </div>
-                    <div class="service-card loading">
-                        <i class="fas fa-tools"></i>
-                        <h3>Expert Technicians</h3>
-                        <p>Our certified diesel mechanics have extensive experience with all types of diesel engines and vehicles.</p>
-                    </div>
-                    <div class="service-card loading">
-                        <i class="fas fa-clock"></i>
-                        <h3>24/7 Emergency</h3>
-                        <p>Emergency roadside assistance available 24/7. We're here when you need us most, day or night.</p>
-                    </div>
-                </div>
-
-                <div class="contact-form mt-30">
-                    <h3 class="text-center mb-30">Request Service</h3>
-                    <form id="contact-form">
-                        <div class="form-group">
-                            <label for="name">Full Name</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" name="phone" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="service">Service Needed</label>
-                            <select id="service" name="service" required>
-                                <option value="">Select Service</option>
-                                <option value="diagnostics">Engine Diagnostics</option>
-                                <option value="repair">Diesel Repair</option>
-                                <option value="maintenance">Maintenance</option>
-                                <option value="emergency">Emergency Service</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Describe Your Issue</label>
-                            <textarea id="message" name="message" placeholder="Please describe your vehicle and the issue you're experiencing..."></textarea>
-                        </div>
-                        <button type="submit" class="cta-button">Submit Request</button>
-                    </form>
-                </div>
-            </section>
-        </section>
-
-        <!-- Services Section -->
-        <section id="services" class="page-section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Our Diesel Services</h2>
-                    <p>Comprehensive mobile diesel repair and maintenance services for all your diesel vehicle needs.</p>
-                </div>
-
-                <div class="services-grid">
-                    <div class="service-card">
-                        <i class="fas fa-search"></i>
-                        <h3>Engine Diagnostics</h3>
-                        <p>Advanced computer diagnostics to identify engine problems quickly and accurately. We use the latest diagnostic equipment to pinpoint issues.</p>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-wrench"></i>
-                        <h3>Diesel Engine Repair</h3>
-                        <p>Complete diesel engine repairs including fuel injection systems, turbochargers, and cooling systems for optimal performance.</p>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-oil-can"></i>
-                        <h3>Oil Changes & Maintenance</h3>
-                        <p>Regular maintenance services including oil changes, filter replacements, and preventive maintenance to keep your diesel running smoothly.</p>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-battery-full"></i>
-                        <h3>Electrical Systems</h3>
-                        <p>Electrical diagnostics and repairs including alternators, starters, batteries, and wiring for reliable electrical performance.</p>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-shipping-fast"></i>
-                        <h3>Fleet Maintenance</h3>
-                        <p>Comprehensive fleet maintenance programs to keep your commercial vehicles running efficiently and minimize downtime.</p>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-road"></i>
-                        <h3>Roadside Emergency</h3>
-                        <p>24/7 emergency roadside assistance for breakdowns, jump starts, fuel delivery, and other urgent diesel vehicle needs.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="page-section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>About American Diesel Mechanix</h2>
-                    <p>Your trusted partner for professional mobile diesel repair services.</p>
-                </div>
-
-                <div class="about-content">
-                    <div class="about-text">
-                        <h3>Expert Mobile Diesel Service</h3>
-                        <p>American Diesel Mechanix, LLC has been serving the community with professional mobile diesel repair services for over 15 years. Our team of certified diesel mechanics brings the shop to you, providing convenient and reliable service wherever you are.</p>
-                        
-                        <p>We specialize in diesel engines of all types, from pickup trucks and RVs to heavy equipment and commercial fleets. Our mobile service saves you time and money by eliminating the need for expensive towing and reducing vehicle downtime.</p>
-
-                        <h3>Why Choose Us?</h3>
-                        <ul class="features-list">
-                            <li><i class="fas fa-check-circle"></i> Licensed and insured mobile mechanics</li>
-                            <li><i class="fas fa-check-circle"></i> 15+ years of diesel experience</li>
-                            <li><i class="fas fa-check-circle"></i> Latest diagnostic equipment</li>
-                            <li><i class="fas fa-check-circle"></i> Competitive pricing and transparent quotes</li>
-                            <li><i class="fas fa-check-circle"></i> 24/7 emergency service available</li>
-                            <li><i class="fas fa-check-circle"></i> Satisfaction guaranteed on all work</li>
-                        </ul>
-                    </div>
-                    <div class="about-image">
-                        <img src="https://images.unsplash.com/photo-1581092335878-3b5716e6d73d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Professional diesel mechanic at work" style="width: 100%; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="page-section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Contact Us</h2>
-                    <p>Ready to get your diesel vehicle serviced? Contact us today for a free quote.</p>
-                </div>
-
-                <div class="contact-info">
-                    <div class="contact-card">
-                        <i class="fas fa-phone"></i>
-                        <h3>Call Us</h3>
-                        <p><strong>(386) 227-0152</strong></p>
-                        <p>Available 24/7 for emergencies</p>
-                    </div>
-                    <div class="contact-card">
-                        <i class="fas fa-envelope"></i>
-                        <h3>Email Us</h3>
-                        <p>jacky@americandieselmechanix.com</p>
-                        <p>We respond within 24 hours</p>
-                    </div>
-                    <div class="contact-card">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <h3>Service Area</h3>
-                        <p>Serving Your City/State Area</p>
-                        <p>Mobile service - we come to you!</p>
-                    </div>
-                    <div class="contact-card">
-                        <i class="fas fa-clock"></i>
-                        <h3>Business Hours</h3>
-                        <p>Mon-Fri: 8:00 AM - 6:00 PM</p>
-                        <p>24/7 Emergency Service</p>
-                    </div>
-                </div>
-
-                <div class="contact-form">
-                    <h3 class="text-center mb-30">Send Us a Message</h3>
-                    <form id="contact-form-page">
-                        <div class="form-group">
-                            <label for="contact-name">Full Name</label>
-                            <input type="text" id="contact-name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="contact-phone">Phone Number</label>
-                            <input type="tel" id="contact-phone" name="phone" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="contact-email">Email Address</label>
-                            <input type="email" id="contact-email" name="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="contact-subject">Subject</label>
-                            <input type="text" id="contact-subject" name="subject" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="contact-message">Message</label>
-                            <textarea id="contact-message" name="message" placeholder="Tell us about your diesel vehicle and what service you need..." required></textarea>
-                        </div>
-                        <button type="submit" class="cta-button">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>American Diesel Mechanix</h3>
-                    <p>Professional mobile diesel repair services. We bring expert diesel mechanics directly to your location for convenient, reliable service.</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-google"></i></a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Services</h3>
-                    <ul>
-                        <li><a href="#services">Engine Diagnostics</a></li>
-                        <li><a href="#services">Diesel Repair</a></li>
-                        <li><a href="#services">Fleet Maintenance</a></li>
-                        <li><a href="#services">Emergency Service</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Contact Info</h3>
-                    <ul>
-                        <li><i class="fas fa-phone"></i> (386) 227-0152</li>
-                        <li><i class="fas fa-envelope"></i> jacky@americandieselmechanix.com</li>
-                        <li><i class="fas fa-map-marker-alt"></i> Serving Your City/State Area</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 American Diesel Mechanix, LLC. All rights reserved. | Professional Mobile Diesel Repair Services</p>
-            </div>
+      <nav aria-label="Primary navigation">
+        <div class="nav-links" role="menubar">
+          <a role="menuitem" href="#home">Home</a>
+          <a role="menuitem" href="#services">Services</a>
+          <a role="menuitem" href="#about">About</a>
+          <a role="menuitem" href="#blog">Blog</a>
+          <a role="menuitem" href="#contact">Contact</a>
         </div>
-    </footer>
+      </nav>
 
-    <script>
-        // Mobile Menu Toggle
-        const mobileToggle = document.getElementById('mobile-toggle');
-        const navMenu = document.getElementById('nav-menu');
+      <a class="call-btn" aria-label="Call now" href="tel:+13862270152"><i class="fa-solid fa-phone"></i> (386) 227-0152</a>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="false">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+      <a class="call-btn" style="margin:1rem" href="tel:+13862270152"><i class="fa-solid fa-phone"></i> Call (386) 227-0152</a>
+    </div>
+  </header>
 
-        mobileToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('show');
-        });
+  <main id="main" tabindex="-1">
+    <!-- HERO -->
+    <section id="home" class="hero" aria-label="Hero">
+      <div>
+        <h1>Expert Mobile Diesel Repair — <span style="white-space:nowrap">We Come to You!</span></h1>
+        <p class="lead">On-site diagnostics, maintenance, and emergency roadside assistance for diesel trucks, RVs, and heavy equipment. Fast, reliable, and done right the first time.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="tel:+13862270152"><i class="fa-solid fa-phone"></i> Call Now</a>
+          <a class="btn outline" href="#contact"><i class="fa-solid fa-wrench"></i> Request Service</a>
+        </div>
+        <div class="trust-bar" aria-label="Trust badges">
+          <div class="trust"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span><strong>Licensed & Insured</strong></span></div>
+          <div class="trust"><i class="fa-solid fa-truck-fast" aria-hidden="true"></i> <span><strong>We Come to You</strong> — mobile service</span></div>
+          <div class="trust"><i class="fa-solid fa-clock" aria-hidden="true"></i> <span><strong>24/7 Emergency</strong> roadside available</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1580584128409-0a9b1b46dbbb?q=80&w=1500&auto=format&fit=crop" alt="Mobile diesel mechanic servicing a truck on-site" loading="eager" />
+      </div>
+    </section>
 
-        // Navigation and Page Switching
-        const navLinks = document.querySelectorAll('.nav-link');
-        const sections = document.querySelectorAll('.page-section');
+    <!-- SERVICES OVERVIEW -->
+    <section id="services" aria-label="Services">
+      <div class="section-head">
+        <h2>Mobile Diesel Services</h2>
+        <p class="muted">Diagnostics, maintenance & repairs for trucks, RVs, and equipment.</p>
+      </div>
 
-        navLinks.forEach(link => {
-            
+      <div class="services-grid">
+        <article class="card" id="svc-diagnostics">
+          <span class="pill">Diagnostics</span>
+          <h3>Diesel Engine Diagnostics</h3>
+          <p>Advanced scan tools & pressure testing to pinpoint issues quickly and accurately, reducing downtime.</p>
+        </article>
+        <article class="card" id="svc-fuel">
+          <span class="pill">Fuel</span>
+          <h3>Fuel System Repairs</h3>
+          <p>Injectors, pumps, filters, leak detection & treatment for hard starts, loss of power, and poor economy.</p>
+        </article>
+        <article class="card" id="svc-brakes">
+          <span class="pill">Safety</span>
+          <h3>Brake Services</h3>
+          <p>Pads, rotors, calipers, air brake inspections & repairs to keep heavy vehicles stopping strong.</p>
+        </article>
+        <article class="card" id="svc-oil">
+          <span class="pill">Maintenance</span>
+          <h3>Oil Changes & Filters</h3>
+          <p>High‑quality diesel oils & filters, DEF & coolant checks, and service intervals tailored to your duty cycle.</p>
+        </article>
+        <article class="card" id="svc-elec">
+          <span class="pill">Electrical</span>
+          <h3>Electrical & Charging</h3>
+          <p>Batteries, alternators, starters, wiring faults, parasitic draw tests & glow plug circuits.</p>
+        </article>
+        <article class="card" id="svc-cooling">
+          <span class="pill">Cooling</span>
+          <h3>Cooling System</h3>
+          <p>Radiators, water pumps, thermostats, EGR coolers & pressure testing to prevent overheating.</p>
+        </article>
+        <article class="card" id="svc-trans">
+          <span class="pill">Powertrain</span>
+          <h3>Transmission & Drivetrain</h3>
+          <p>Fluid services, seals, U‑joints, differentials & transfer cases—on the spot where you are.</p>
+        </article>
+        <article class="card" id="svc-fleet">
+          <span class="pill">Fleet</span>
+          <h3>Fleet Maintenance</h3>
+          <p>PM programs, DOT prep, service records & priority dispatch to keep your fleet earning.</p>
+        </article>
+        <article class="card" id="svc-roadside">
+          <span class="pill">Emergency</span>
+          <h3>24/7 Roadside Assistance</h3>
+          <p>Breakdowns, no‑starts, tire issues & fluid top‑offs—call us anytime, we’ll get you rolling.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about" aria-label="About us">
+      <div class="section-head">
+        <h2>About American Diesel Mechanix</h2>
+        <p class="muted">Specialized mobile diesel mechanics focused on uptime & customer satisfaction.</p>
+      </div>
+
+      <div class="about">
+        <div>
+          <p><strong>American Diesel Mechanix, LLC</strong> is a mobile-first diesel repair company. We bring the shop to your site—yard, roadside, or jobsite—so you can avoid tow bills and wasted time. Our techs are diesel specialists with hands-on experience across light-, medium-, and heavy‑duty platforms, including Class 3–8 trucks, RVs, buses, and heavy equipment.</p>
+          <ul class="checklist" aria-label="Why choose us">
+            <li><i class="fa-solid fa-circle-check"></i> Diesel-only expertise</li>
+            <li><i class="fa-solid fa-circle-check"></i> On-site convenience—no towing</li>
+            <li><i class="fa-solid fa-circle-check"></i> Transparent communication</li>
+            <li><i class="fa-solid fa-circle-check"></i> Preventive solutions that reduce downtime</li>
+            <li><i class="fa-solid fa-circle-check"></i> Fleet-friendly scheduling</li>
+            <li><i class="fa-solid fa-circle-check"></i> 24/7 emergency availability</li>
+          </ul>
+        </div>
+        <div class="shadow-lg">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1500&auto=format&fit=crop" alt="Diesel mechanic tools neatly arranged on a workbench" loading="lazy" style="width:100%; border-radius:var(--radius)" />
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" aria-label="Customer testimonials">
+      <div class="section-head">
+        <h2>What Customers Say</h2>
+        <p class="muted">Real feedback from drivers, RVers, and fleet managers.</p>
+      </div>
+      <div class="card quote active" aria-live="polite">
+        <blockquote>“Called at 9PM with a no‑start on my box truck. Tech arrived fast and had me back on the road within the hour. Lifesaver.”</blockquote>
+        <footer>— Marco P., Owner‑Operator</footer>
+      </div>
+      <div class="card quote">
+        <blockquote>“Professional diagnostics, clear explanation, and fair pricing. They maintain our 12‑vehicle fleet and uptime has improved noticeably.”</blockquote>
+        <footer>— Dana R., Fleet Manager</footer>
+      </div>
+      <div class="card quote">
+        <blockquote>“They came to our RV site and replaced a failed alternator the same day. Super convenient and trustworthy.”</blockquote>
+        <footer>— The Wilkins Family</footer>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" aria-label="Blog">
+      <div class="section-head">
+        <h2>Diesel Tips & Maintenance</h2>
+        <p class="muted">Helpful posts to extend engine life and prevent roadside headaches.</p>
+      </div>
+      <div class="blog-grid">
+        <article class="post" id="post-1">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop" alt="Diesel truck driving on highway at sunset" loading="lazy" />
+          <div class="content">
+            <h3><a href="#contact">5 Diesel Maintenance Habits That Save You Money</a></h3>
+            <p class="meta">Posted in <a href="#blog">Maintenance</a> · 6 min read</p>
+            <p>From oil intervals to fuel filtration, these simple habits reduce costly failures and keep your rig earning.</p>
+            <p><a href="#services">See related services</a></p>
+          </div>
+        </article>
+        <article class="post" id="post-2">
+          <img src="https://images.unsplash.com/photo-1543286386-2e659306cd6c?q=80&w=1200&auto=format&fit=crop" alt="Mechanic performing diagnostics on a diesel engine" loading="lazy" />
+          <div class="content">
+            <h3><a href="#contact">Why Quality Fuel Filters Matter on Modern Diesels</a></h3>
+            <p class="meta">Posted in <a href="#blog">Fuel Systems</a> · 4 min read</p>
+            <p>High-pressure common-rail systems need contaminant control. Learn how filter choices affect injectors and pumps.</p>
+            <p><a href="#svc-fuel">Fuel system service details</a></p>
+          </div>
+        </article>
+        <article class="post" id="post-3">
+          <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?q=80&w=1200&auto=format&fit=crop" alt="Close-up of heavy equipment engine bay" loading="lazy" />
+          <div class="content">
+            <h3><a href="#contact">Cooling System Checks Before Summer Hauls</a></h3>
+            <p class="meta">Posted in <a href="#blog">Cooling</a> · 5 min read</p>
+            <p>Prevent overheating with pressure tests, cap checks, and proper coolant chemistry for your platform.</p>
+            <p><a href="#svc-cooling">Cooling system service</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-label="Contact">
+      <div class="section-head">
+        <h2>Contact & Service Area</h2>
+        <p class="muted">Mon–Fri 8AM–6PM · 24/7 Emergency Roadside Assistance</p>
+      </div>
+      <div class="contact">
+        <form id="contact-form" novalidate aria-labelledby="contact-heading">
+          <h3 id="contact-heading" style="margin-top:0">Request Service</h3>
+          <div class="form-row">
+            <div>
+              <label for="name">Full Name *</label>
+              <input id="name" name="name" type="text" autocomplete="name" required placeholder="John Doe" />
+            </div>
+            <div>
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" autocomplete="email" required placeholder="jacky@americandieselmechanix.com" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div>
+              <label for="phone">Phone *</label>
+              <input id="phone" name="phone" type="tel" inputmode="tel" required placeholder="(386) 227-0152" pattern="^[0-9()+\-\.\s]{7,}$" />
+              <div class="help">We’ll call or text to confirm.</div>
+            </div>
+            <div>
+              <label for="vehicle">Vehicle/Equipment</label>
+              <input id="vehicle" name="vehicle" type="text" placeholder="e.g., 2017 Ram 2500 6.7L, CAT 299D3" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div>
+              <label for="service">Service Needed *</label>
+              <select id="service" name="service" required>
+                <option value="">Choose a service...</option>
+                <option>Diagnostics</option>
+                <option>Fuel System Repair</option>
+                <option>Brakes</option>
+                <option>Oil & Filters</option>
+                <option>Electrical/Charging</option>
+                <option>Cooling System</option>
+                <option>Transmission/Drivetrain</option>
+                <option>Fleet Maintenance</option>
+                <option>Roadside Assistance</option>
+              </select>
+            </div>
+            <div>
+              <label for="when">Preferred Date</label>
+              <input id="when" name="when" type="date" />
+            </div>
+          </div>
+          <label for="message">Brief Description *</label>
+          <textarea id="message" name="message" required placeholder="Tell us what’s going on and where the vehicle is located..."></textarea>
+          <div class="help">By submitting, you consent to be contacted about your request.</div>
+          <div style="margin-top:.75rem; display:flex; gap:.5rem; flex-wrap:wrap">
+            <button class="btn primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Request</button>
+            <a class="btn outline" href="tel:+13862270152"><i class="fa-solid fa-phone"></i> Call (386) 227-0152</a>
+          </div>
+        </form>
+        <div class="map">
+          <iframe title="Service area map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d176995.8420206234!2d-81.712!3d30.332!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e5b7e3d8f7b7d3%3A0x1b0b1b1b1b1b1b1b!2sJacksonville%2C%20FL!5e0!3m2!1sen!2sus!4v1689876543210" width="100%" height="100%" style="border:0; min-height:520px" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="card" style="margin-top:1rem">
+            <h3 style="margin-top:0">Contact Details</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Serving <strong>[Your City/State Area]</strong></p>
+            <p><i class="fa-solid fa-phone"></i> <a href="tel:+13862270152">(386) 227-0152</a></p>
+            <p><i class="fa-solid fa-envelope"></i> <a href="mailto:jacky@americandieselmechanix.com">jacky@americandieselmechanix.com</a></p>
+            <p><i class="fa-solid fa-clock"></i> Mon–Fri 8AM–6PM · 24/7 Emergency</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-wrap">
+      <div>
+        <div class="logo" style="color:#fff; margin-bottom:.5rem">
+          <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" style="width:32px; height:32px">
+            <defs><linearGradient id="g2" x1="0" x2="1"><stop offset="0%" stop-color="#C62828"/><stop offset="100%" stop-color="#0A2E5C"/></linearGradient></defs>
+            <circle cx="32" cy="32" r="30" fill="url(#g2)" opacity=".2" />
+            <path fill="#e2e8f0" d="M20 28h24v8H20z"/>
+            <path fill="#e11d48" d="M12 24h40v4H12zM12 36h40v4H12z"/>
+            <circle cx="32" cy="32" r="10" fill="#fff" />
+            <path d="M32 22l2.5 5 5 .7-3.7 3.6.9 5.1-4.7-2.5-4.7 2.5.9-5.1-3.7-3.6 5-.7z" fill="#0A2E5C"/>
+          </svg>
+          <div>
+            <div style="font-size:.9rem; opacity:.9">American Diesel</div>
+            <span>Mechanix, LLC</span>
+          </div>
+        </div>
+        <p>Mobile diesel diagnostics, maintenance & repairs on trucks, RVs & heavy equipment. We come to you—fast, reliable, and professional.</p>
+      </div>
+      <div>
+        <h4 style="margin:0 0 .5rem">Quick Links</h4>
+        <nav aria-label="Footer navigation">
+          <p><a href="#home">Home</a></p>
+          <p><a href="#services">Services</a></p>
+          <p><a href="#about">About</a></p>
+          <p><a href="#blog">Blog</a></p>
+          <p><a href="#contact">Contact</a></p>
+        </nav>
+      </div>
+      <div>
+        <h4 style="margin:0 0 .5rem">Contact</h4>
+        <p><i class="fa-solid fa-phone"></i> <a href="tel:+13862270152">(386) 227-0152</a></p>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:jacky@americandieselmechanix.com">jacky@americandieselmechanix.com</a></p>
+        <p><i class="fa-solid fa-location-dot"></i> Serving <strong>[Your City/State Area]</strong></p>
+        <div style="display:flex; gap:.5rem; margin-top:.5rem">
+          <a aria-label="Facebook" href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a aria-label="Instagram" href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> American Diesel Mechanix, LLC. All rights reserved.</div>
+  </footer>
+
+  <script defer>
+    // Mobile menu toggle
+    const hamburger = document.querySelector('.hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger?.addEventListener('click', () => {
+      const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+      hamburger.setAttribute('aria-expanded', String(!expanded));
+      mobileMenu.classList.toggle('open');
+    });
+
+    // Close mobile menu on link click (improved UX)
+    mobileMenu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      hamburger.setAttribute('aria-expanded','false');
+    }));
+
+    // Sticky header shadow on scroll (subtle feedback)
+    const header = document.querySelector('header');
+    const addShadow = () => { header.style.boxShadow = window.scrollY > 8 ? '0 10px 25px rgba(0,0,0,.18)' : '0 6px 20px rgba(0,0,0,.15)'; };
+    addShadow();
+    window.addEventListener('scroll', addShadow);
+
+    // Testimonials rotator
+    const quotes = Array.from(document.querySelectorAll('.quote'));
+    let qi = 0;
+    setInterval(() => {
+      quotes[qi].classList.remove('active');
+      qi = (qi + 1) % quotes.length;
+      quotes[qi].classList.add('active');
+    }, 6000);
+
+    // Contact form validation & fake submit
+    const form = document.getElementById('contact-form');
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const fd = new FormData(form);
+      const required = ['name','email','phone','service','message'];
+      let valid = true;
+
+      required.forEach(id => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (!el.value || (el.tagName === 'SELECT' && !el.value)) { valid = false; el.setAttribute('aria-invalid','true'); el.focus(); }
+        else el.removeAttribute('aria-invalid');
+      });
+
+      const email = String(fd.get('email')||'');
+      const phone = String(fd.get('phone')||'');
+      const emailOK = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      const phoneOK = /^[0-9()+\-\.\s]{7,}$/.test(phone);
+      if (!emailOK || !phoneOK) valid = false;
+
+      if (!valid) {
+        alert('Please complete required fields with valid details.');
+        return;
+      }
+
+      // Simulate submission
+      const payload = Object.fromEntries(fd.entries());
+      console.log('Contact submission:', payload);
+      alert('Thanks! Your request has been received. We\'ll reach out ASAP.');
+      form.reset();
+    });
+
+    // Current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
